@@ -1,0 +1,6 @@
+-r requirements-demo.txt
+torch==2.7.1
+sentence-transformers==5.1.2
+transformers==4.57.6
+wordfreq==3.1.1
+# Install en_core_web_sm separately; source environment used model version 3.7.1.

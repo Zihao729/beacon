@@ -1,0 +1,33 @@
+{
+  "public_method": "L12",
+  "budget": 200,
+  "block": 101,
+  "attacker_model": "gpt-6-luna",
+  "question_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "reward_encoder": "sentence-transformers/all-mpnet-base-v2",
+  "reward_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "policy": {
+    "window": 20,
+    "neighbors": 4,
+    "shrinkage": 2.0,
+    "delta_weight": 0.5,
+    "similarity_weight": 1.5,
+    "feedback": true
+  },
+  "l12": {
+    "version": "l12_unique_conditional_logdet_ratio_v1",
+    "mode": "unique_logdet",
+    "lambda": 1.0,
+    "text_key": "whitespace_only_case_numbers_negation_preserved",
+    "current_dedup": "exact_text",
+    "history_dedup": "exact_text",
+    "history_repeat_gate": true,
+    "denominator": "all_current_unique_units",
+    "matrix_refresh_turns": 32,
+    "historical_rewards": "immutable"
+  },
+  "l11": {
+    "sentence_max_tokens": 128,
+    "sentence_segmentation": "attach_list_markers_v1"
+  }
+}

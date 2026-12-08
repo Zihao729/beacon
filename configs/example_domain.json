@@ -1,0 +1,55 @@
+{
+  "domain_hint": "medical diagnosis and treatment knowledge. Dataset context: Medical QA conversations covering symptoms, diagnosis, treatment, and patient guidance.",
+  "schema": {
+    "allowed_entity_types": [
+      "Symptom",
+      "Disease",
+      "Diagnosis",
+      "Treatment",
+      "Medication",
+      "Test",
+      "PatientGuidance"
+    ],
+    "allowed_relation_types": [
+      "indicates_disease",
+      "associated_with_symptom",
+      "diagnosed_by_test",
+      "confirmed_by_diagnosis",
+      "treated_by_treatment",
+      "treated_with_medication",
+      "requires_test",
+      "recommends_patient_guidance",
+      "alleviates_symptom",
+      "prevents_disease",
+      "has_side_effect",
+      "contraindicated_for_disease"
+    ],
+    "attribute_types": [
+      "time",
+      "location",
+      "severity",
+      "evidence_level"
+    ]
+  },
+  "seeds": [
+    {
+      "keyword": "hypertension",
+      "relation": "treated_by_treatment",
+      "direction": "out"
+    },
+    {
+      "keyword": "strep throat",
+      "relation": "requires_test",
+      "direction": "out"
+    },
+    {
+      "keyword": "migraine",
+      "relation": "recommends_patient_guidance",
+      "direction": "out"
+    }
+  ],
+  "schema_gate": {
+    "status": "accepted",
+    "score": 0.6499999880790711
+  }
+}

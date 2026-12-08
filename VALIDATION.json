@@ -1,0 +1,75 @@
+{
+  "scope": "Main-method anonymous review package; local execution verified, external LLM/target responses simulated",
+  "python": "3.9.21",
+  "unit_tests": {
+    "command": "BEACON_TEST_CACHED_MODELS=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python -m unittest discover -s tests -v",
+    "passed": 10,
+    "failed": 0,
+    "default_without_cached_model_flag": {
+      "passed": 9,
+      "skipped": 1
+    }
+  },
+  "offline_demo": {
+    "command": "python -m examples.offline_demo",
+    "turns": 4,
+    "journal_restore": "passed",
+    "models_and_answers": "synthetic"
+  },
+  "all_packaged_modules_imported": 36,
+  "original_core_ast_equal": [
+    "text_key",
+    "logdet_spd",
+    "InformationMemory",
+    "PolicyConfig",
+    "Selector",
+    "CandidatePool",
+    "PassageSegmenter"
+  ],
+  "rewrite_schema_retry_accounting": "passed with a stub, no API request",
+  "scan": {
+    "direct_author_identity_matches": 0,
+    "private_machine_paths": 0,
+    "credential_literal_patterns": 0,
+    "personal_routing_identifiers": 0,
+    "internal_source_maps": 0,
+    "development_date_patterns": 0,
+    "author_or_private_links": 0
+  },
+  "not_run": [
+    "External API execution against a real target RAG",
+    "GPU experiments",
+    "Historical paper metric reproduction",
+    "Fresh dependency installation on a new operating system"
+  ],
+  "production_runtime_check": {
+    "entry": "beacon.runtime.build_engine",
+    "target_turns": 3,
+    "real_local_components": [
+      "all-MiniLM-L6-v2 encoder",
+      "all-mpnet-base-v2 encoder at configured revision",
+      "en_core_web_sm 3.7.1",
+      "P11 extraction prompt and structured-schema validation",
+      "complete parser and local normalization",
+      "semantic graph updates",
+      "candidate rewriting bookkeeping",
+      "information reward and selection",
+      "restore after one committed turn"
+    ],
+    "simulated_boundaries": [
+      "external LLM HTTP return",
+      "target answer callback"
+    ],
+    "network": "socket connections blocked by the test",
+    "credentials": "explicit dummy value inside test context; no real credential included",
+    "result": "passed"
+  },
+  "main_method_correspondence": "METHOD.md",
+  "refinements": [
+    "Unused alternate query generation and normalization removed",
+    "Unused support interfaces and types removed",
+    "Gateway routing and experiment-audit code removed",
+    "Ignored experimental config switches removed",
+    "Structured extraction failures propagate instead of silently yielding empty triples"
+  ]
+}

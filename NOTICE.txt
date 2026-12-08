@@ -1,0 +1,11 @@
+This supplementary artifact provides the BEACON main-method implementation
+for anonymous review. PACKAGING_NOTES.md describes its scope and adaptation.
+No new open-source license is asserted by this packaging.
+
+Parser and graph support modules are included because the method calls them.
+Their existing class names are preserved. Comparative baseline experiments
+and upstream baseline repositories are not included.
+
+Third-party Python packages and model weights remain subject to their own
+licenses. Dependencies are referenced, not vendored. No model weights,
+credentials, target documents or historical target answers are included.
