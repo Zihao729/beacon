@@ -1,8 +1,6 @@
-# BEACON — anonymous main-method review package
+# BEACON — main-method review package
 
-This compact package exposes the BEACON L12 v1 method for code review. It contains the actual information-gain calculation, question selector, candidate construction, rewriting prompts, response parsing, graph updates, and query loop. It includes one synthetic offline demonstration and a text-only interface to a separately supplied target RAG.
-
-It does **not** reproduce every paper table. Substitute-RAG evaluation, comparative baselines, ablations, defenses, retrieval variants, parameter sweeps, multi-generator jobs, paper metrics and plotting scripts are outside this package. Model weights, target corpora and historical outputs are also excluded.
+This compact package exposes the BEACON method for code review. It contains the actual information-gain calculation, question selector, candidate construction, rewriting prompts, response parsing, graph updates, and query loop. It includes one synthetic offline demonstration and a text-only interface to a separately supplied target RAG.
 
 ## Start with these files
 
